@@ -1,7 +1,7 @@
 **Rodrigo Cristóbal Paz Jiménez**  
 Ciudad de México, Coyoacán  
 Tel. \+52 564 306 9168 · Correo: contactorodrigopaz@gmail.com  
-LinkedIn: www.linkedin.com/in/rodrigo-paz-code · GitHub: github.com/rodrigopazTech
+LinkedIn: www.linkedin.com/in/rodrigo-paz-code · GitHub: github.com/rodrigopazTech · Portafolio: https://rodrigo-paz-portfolio.vercel.app
 
 ---
 

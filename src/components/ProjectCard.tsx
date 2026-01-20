@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
 import { Project } from '../data/projects'
-import { ExternalLink, Github } from 'lucide-react'
+import { ExternalLink, Github, Lock } from 'lucide-react'
 
 interface ProjectCardProps {
   project: Project
@@ -26,19 +26,33 @@ const ProjectCard = ({ project, index }: ProjectCardProps) => {
       className="card group hover:scale-105 transition-transform duration-300"
     >
       <div className="flex justify-between items-start mb-4">
-        <span className={`px-3 py-1 rounded-full text-xs font-semibold ${categoryColors[project.category] || 'bg-gray-100 text-gray-800'}`}>
-          {project.category.toUpperCase()}
-        </span>
+        <div className="flex items-center gap-2">
+          <span className={`px-3 py-1 rounded-full text-xs font-semibold ${categoryColors[project.category] || 'bg-gray-100 text-gray-800'}`}>
+            {project.category.toUpperCase()}
+          </span>
+          {project.isPrivate && (
+            <span className="px-2 py-1 bg-amber-100 text-amber-800 rounded-full text-xs font-semibold flex items-center gap-1">
+              <Lock className="w-3 h-3" />
+              Privado
+            </span>
+          )}
+        </div>
         <div className="flex gap-2">
-          <a
-            href={project.githubUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-gray-600 hover:text-primary-600 transition-colors"
-            aria-label={`Ver código de ${project.title} en GitHub`}
-          >
-            <Github className="w-5 h-5" />
-          </a>
+          {project.isPrivate ? (
+            <div className="text-gray-400 cursor-not-allowed" title="Repositorio privado - Código disponible bajo solicitud">
+              <Lock className="w-5 h-5" />
+            </div>
+          ) : project.githubUrl ? (
+            <a
+              href={project.githubUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gray-600 hover:text-primary-600 transition-colors"
+              aria-label={`Ver código de ${project.title} en GitHub`}
+            >
+              <Github className="w-5 h-5" />
+            </a>
+          ) : null}
           {project.liveUrl && (
             <a
               href={project.liveUrl}
@@ -99,6 +113,11 @@ const ProjectCard = ({ project, index }: ProjectCardProps) => {
             </span>
           ))}
         </div>
+        {project.isPrivate && (
+          <p className="text-xs text-gray-500 italic mt-3">
+            Repositorio privado - Código disponible bajo solicitud para revisión
+          </p>
+        )}
       </div>
     </motion.div>
   )

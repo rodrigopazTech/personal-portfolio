@@ -5,8 +5,9 @@ export interface Project {
   longDescription: string
   role: string
   stack: string[]
-  githubUrl: string
+  githubUrl?: string
   liveUrl?: string
+  isPrivate?: boolean
   highlights: string[]
   pmFocus: string[]
   category: 'fullstack' | 'frontend' | 'backend' | 'ai' | 'data' | 'iot'
@@ -42,7 +43,7 @@ export const projects: Project[] = [
     longDescription: 'Sistema Point of Sale completo desarrollado desde cero para carnicerías en México. Incluye aplicación web full stack, integración con hardware (básculas) mediante Raspberry Pi, y middleware en Python para comunicación en tiempo real vía WebSocket.',
     role: 'Desarrollador Full Stack (único desarrollador)',
     stack: ['TypeScript', 'React', 'Node.js', 'Python', 'Raspberry Pi', 'Docker', 'WebSockets'],
-    githubUrl: 'https://github.com/rodrigopazTech/butcher-buddy-pos',
+    isPrivate: true,
     highlights: [
       'Desarrollo completo end-to-end (frontend + backend + infraestructura)',
       'Integración hardware-software con Raspberry Pi y básculas',
@@ -104,7 +105,7 @@ export const projects: Project[] = [
     longDescription: 'Bot desarrollado específicamente para academias que utiliza inteligencia artificial para mejorar la experiencia educativa y automatizar procesos administrativos.',
     role: 'Desarrollo con IA',
     stack: ['TypeScript', 'IA/ML', 'Bots'],
-    githubUrl: 'https://github.com/rodrigopazTech/aulabot-academia-inteligente',
+    isPrivate: true,
     highlights: [
       'Integración de IA para automatización',
       'Bot inteligente para academias',
