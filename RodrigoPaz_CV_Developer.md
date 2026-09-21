@@ -6,7 +6,7 @@ LinkedIn: www.linkedin.com/in/rodrigo-paz-code · GitHub: github.com/rodrigopazT
 ---
 
 ### **Perfil Profesional**
-
+https://rodrigo-paz-portfolio.vercel.app
 Desarrollador **Java Full Stack** con experiencia en sistemas empresariales basados en **Spring Boot**, enfocado en la creación de aplicaciones con **arquitecturas escalables** y mantenibles. Especializado en desarrollo backend, APIs REST y bases de datos relacionales. Cuenta con experiencia en liderazgo técnico y transferencia de conocimiento, con alto interés en la adopción de nuevas tecnologías.
 
 ---
